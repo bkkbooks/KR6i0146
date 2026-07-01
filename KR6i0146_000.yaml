@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6i0146/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 佛說勝軍王所問經
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T14/T14n0516.xml
+    old_id: T14n0516
+hash: sha256:c084f0a374f92e340d91ff9f7c8405de76446d886ad580b56a6c2a9d4ac78285
