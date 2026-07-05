@@ -34,9 +34,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6i0146_000.yaml, hash: 'sha256:c084f0a374f92e340d91ff9f7c8405de76446d886ad580b56a6c2a9d4ac78285'}
-  - {seq: 1, filename: KR6i0146_001.yaml, hash: 'sha256:89761055c97fc4796a957c5052a4edd848f1f0558fab63aa4cb74aa46e51d565'}
+  - {seq: 1, filename: KR6i0146_001.yaml, hash: 'sha256:486327b478bea5761d8fc89d5ab04251359311d49cf42fb6e7fe1ae06521bec5'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6i0146_001.markers.yaml, hash: 'sha256:7dd4cfb854c0b7984f3ed152ed5d144eb5199b24bab00ca570391fa85244ee9c'}
+  - {seq: 0, role: markers, filename: assets/KR6i0146_000.markers.yaml, hash: 'sha256:6a53fc6879819643bd216af6a5f0dacad065b6eb4bd7e938b3de3ccda3b3b7b2'}
+  - {seq: 1, role: markers, filename: assets/KR6i0146_001.markers.yaml, hash: 'sha256:55f9c286f183d37413d05138262da473cfd6abc3267cc2992d30477c0793d1d7'}
 table_of_contents:
 - ref:
     seq: 1
@@ -48,7 +49,4 @@ table_of_contents:
   label: 佛說勝軍王所問經
   type: juan
   level: 1
-hash: sha256:87eb28bff927b1953a54549b8dea335e89bfb9e1ac76cec3eebba8ddfb214e22
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:79affb00186420582dd53e9562f36b840b374c58755594b8be7325fd9b6aa9dd
